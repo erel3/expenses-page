@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Expenses</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #000; color: #e0e0e0;
+      line-height: 1.7;
+    }
+
+    .header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(180deg, #0a1628 0%, #000 100%);
+    }
+    .header a.back {
+      color: #4a9eff; text-decoration: none; font-size: 0.9em;
+      display: inline-block; margin-bottom: 24px;
+    }
+    .header a.back:hover { text-decoration: underline; }
+    .header h1 {
+      font-size: 2.2em; font-weight: 700; color: #fff;
+      margin-bottom: 8px;
+    }
+    .header .updated { color: #7a8ba3; font-size: 0.9em; }
+
+    .content {
+      max-width: 640px; margin: 0 auto; padding: 40px 24px 80px;
+    }
+    .content h2 {
+      font-size: 1.2em; font-weight: 600; color: #fff;
+      margin: 36px 0 12px;
+      padding-top: 36px; border-top: 1px solid #111;
+    }
+    .content h2:first-child { border: none; padding-top: 0; margin-top: 0; }
+    .content p { margin-bottom: 14px; color: #9aa5b4; font-size: 0.95em; }
+    .content strong { color: #cdd5e0; }
+    .content ul {
+      margin: 0 0 14px 20px; color: #9aa5b4; font-size: 0.95em;
+    }
+    .content li { margin-bottom: 8px; }
+    .content a { color: #4a9eff; text-decoration: none; }
+    .content a:hover { text-decoration: underline; }
+
+    .footer {
+      text-align: center; padding: 40px 20px;
+      border-top: 1px solid #111; color: #444; font-size: 0.8em;
+    }
+    .footer a { color: #555; text-decoration: none; margin: 0 12px; }
+    .footer a:hover { color: #888; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <a href="/" class="back">&larr; Back to Expenses</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 7, 2026</p>
+  </div>
+
+  <div class="content">
+    <h2>Overview</h2>
+    <p>Expenses is an iPhone and Mac app that shows what you spent, read from your banks' notifications and statements. This policy explains what the app reads, where it keeps it and what leaves your devices.</p>
+
+    <h2>Data Collection</h2>
+    <p>Expenses does <strong>not</strong> collect, store or transmit any of your data to the developer or to any third party. There is no account, no analytics, no advertising and no tracking. The developer has no access to your payments.</p>
+
+    <h2>What the App Reads</h2>
+    <ul>
+      <li><strong>Bank notifications</strong>: only the ones your own Shortcuts automation hands to the app's Log Payment action.</li>
+      <li><strong>Bank statements</strong>: only the PDF files you choose to import.</li>
+      <li><strong>What you type</strong>: payments you add, categories, corrections and rules.</li>
+    </ul>
+
+    <h2>Where It Is Kept</h2>
+    <p>Everything stays on your devices and in the app's folder of <strong>your own iCloud Drive</strong>, so your iPhone and Mac show the same payments. Apple stores it under your Apple Account; the developer cannot read it. Deleting the app's data in your iCloud settings (iCloud → Manage Storage → Expenses) removes it everywhere.</p>
+
+    <h2>What Leaves Your Device</h2>
+    <ul>
+      <li><strong>Exchange rates</strong>: only when you show amounts in a currency other than the tenge, the app downloads that currency's rates from the free currency API (fawazahmed0/currency-api, served by jsDelivr and Cloudflare). The request names a currency and a date, never a payment.</li>
+      <li><strong>Apple Intelligence</strong>: where available, suggestions for an unknown notification are made by the on-device model; nothing is sent anywhere.</li>
+      <li><strong>Sharing</strong>: rules or an anonymized statement sample (digits replaced, words masked) leave the device only when you share them yourself, through the share sheet.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children and collects no data from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version is published on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions: open an issue at <a href="https://github.com/Erel3/expenses/issues">github.com/Erel3/expenses</a>.</p>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2026 Andrey Kim</p>
+    <p style="margin-top: 8px;">
+      <a href="/">Home</a>
+      <a href="/privacy">Privacy Policy</a>
+    </p>
+  </div>
+
+</body>
+</html>
