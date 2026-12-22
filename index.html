@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Expenses — What You Spent, From Your Bank's Own Notifications</title>
-  <meta name="description" content="A macOS widget and window showing what was spent, built from the bank push notifications your iPhone already receives. No bank login, no server.">
-  <meta property="og:title" content="Expenses for macOS">
-  <meta property="og:description" content="What you spent, from your bank's own push notifications. No bank login, no server.">
+  <meta name="description" content="What you spent, on the iPhone and the Mac, read from the notifications your bank sends and the statements it issues. No bank login, no server.">
+  <meta property="og:title" content="Expenses for iPhone and Mac">
+  <meta property="og:description" content="What you spent, from your bank's own notifications and statements. No bank login, no server.">
   <meta property="og:image" content="https://expenses.erel3.me/icon.png">
   <meta property="og:url" content="https://expenses.erel3.me/">
   <link rel="icon" type="image/png" href="icon.png">
@@ -139,19 +139,17 @@
   <div class="hero">
     <img src="icon.png" alt="Expenses icon">
     <h1>Expenses</h1>
-    <p class="subtitle">What you spent, from your bank's own push notifications</p>
+    <p class="subtitle">What you spent, from your bank's own notifications</p>
     <div class="badges">
-      <a href="https://github.com/Erel3/expenses/releases/latest" class="badge">Download from GitHub</a>
-      <a href="https://github.com/Erel3/expenses-capture#readme" class="badge badge--quiet">Setup guide</a>
+      <a href="https://github.com/Erel3/expenses" class="badge">Source code</a>
     </div>
   </div>
 
   <div class="section" style="padding-bottom: 0;">
     <div class="notice">
-      <strong>Built for Kazakhstan's banks for now.</strong> Kaspi Gold purchases and Freedom debits are
-      read today; Halyk pushes are kept until their format is known. Another bank needs its own parsing
-      rules in <a href="https://github.com/Erel3/expenses-capture/blob/main/parse.js">parse.js</a>,
-      and setup still means building the iPhone shortcut from source.
+      <strong>Still in testing, not on the App Store yet.</strong> The Mac download on GitHub (0.1.6) is an
+      older version that captures payments another way, so it does not match this page. Expenses is built
+      for Kazakhstan's banks for now: Kaspi, Freedom and Halyk.
     </div>
   </div>
 
@@ -161,19 +159,19 @@
       <div class="flow-step">
         <div class="num">Step 1</div>
         <h3>Capture</h3>
-        <p>A Shortcuts automation on the iPhone saves every bank push to iCloud Drive</p>
+        <p>A Shortcuts automation on the iPhone hands every bank notification to the app</p>
       </div>
       <span class="flow-arrow">&rarr;</span>
       <div class="flow-step">
         <div class="num">Step 2</div>
-        <h3>Parse</h3>
-        <p>One parser turns each push into an amount, a merchant and a category</p>
+        <h3>Read</h3>
+        <p>The app finds the amount and the shop in each one, by rules you can add to</p>
       </div>
       <span class="flow-arrow">&rarr;</span>
       <div class="flow-step">
         <div class="num">Step 3</div>
         <h3>See it</h3>
-        <p>The Mac shows today and this month in a widget and a window</p>
+        <p>The iPhone and the Mac show today and this month, in the app and a widget</p>
       </div>
     </div>
   </div>
@@ -184,37 +182,37 @@
       <div class="feature feature--tall">
         <div class="feature-icon">🧩</div>
         <h3>A Widget in Three Sizes</h3>
-        <p>Today and this month; the month by category; the month with the latest payments. It stays right across midnight and the end of the month without the app.</p>
+        <p>Today and this month, spending by category, the latest payments and the next subscription charge, on the iPhone and the Mac.</p>
       </div>
       <div class="feature feature--wide">
-        <div class="feature-icon">🗓️</div>
-        <h3>Every Payment by Day</h3>
-        <p>A window with a month's payments day by day and a category filter, plus the pushes no parser understood yet, so a new format is seen at a glance.</p>
+        <div class="feature-icon">📄</div>
+        <h3>Bank Statements, Checked</h3>
+        <p>Import a PDF statement from Kaspi Gold, Freedom or Halyk. Its rows replace the notifications for the days it covers, once they add up to the bank's own totals.</p>
       </div>
       <div class="feature">
-        <div class="feature-icon">✏️</div>
-        <h3>Corrections</h3>
-        <p>Recategorise one payment or every payment of a merchant, fix an amount, hide a line</p>
+        <div class="feature-icon">🔁</div>
+        <h3>Subscriptions</h3>
+        <p>Charges that repeat, when the next one comes, and a note when the price changes</p>
       </div>
       <div class="feature">
         <div class="feature-icon">💵</div>
         <h3>Cash Too</h3>
-        <p>A "Log Expense" shortcut records payments that send no push</p>
+        <p>Type in a payment that sends no notification, from the app or Control Center</p>
       </div>
       <div class="feature feature--wide">
-        <div class="feature-icon">🔁</div>
-        <h3>One Parser, Two Devices</h3>
-        <p>The phone and the Mac run the same JavaScript file (on the Mac through JavaScriptCore), so they always agree on what a push means.</p>
+        <div class="feature-icon">🔎</div>
+        <h3>Teach It a New Format</h3>
+        <p>A notification the app does not know is shown, never guessed. Pick the amount and the shop once, and the new rule reads the ones like it.</p>
       </div>
       <div class="feature">
-        <div class="feature-icon">🗂️</div>
-        <h3>Append-Only</h3>
-        <p>Nothing captured is rewritten or deleted; hiding can be undone</p>
+        <div class="feature-icon">✏️</div>
+        <h3>Corrections</h3>
+        <p>Change the category of one payment or a whole shop, fix an amount, hide a line</p>
       </div>
       <div class="feature feature--full">
         <div class="feature-icon">🔒</div>
         <h3>No Bank Login, No Server</h3>
-        <p>Expenses never touches your bank account. It reads only the notifications your iPhone already receives, and every file stays in your own iCloud Drive.</p>
+        <p>Expenses never touches your bank account. It reads only the notifications your iPhone already receives and the statements you import, and everything stays on your devices and in your own iCloud.</p>
       </div>
     </div>
   </div>
@@ -222,11 +220,10 @@
   <div class="section">
     <h2>Requirements</h2>
     <ul class="req-list">
-      <li><span>&#9679;</span> macOS 15 (Sequoia) or later</li>
-      <li><span>&#9679;</span> An iPhone with Shortcuts and iCloud Drive, signed in to the same Apple Account</li>
-      <li><span>&#9679;</span> Kaspi.kz or Freedom (Halyk captured, not read yet)</li>
-      <li><span>&#9679;</span> The "Log Payment" shortcut, built from <a href="https://github.com/Erel3/expenses-capture">expenses-capture</a></li>
-      <li><span>&#9679;</span> Open at Login turned on, or the widget stops updating after a restart</li>
+      <li><span>&#9679;</span> An iPhone with iOS 27 or later, to capture notifications</li>
+      <li><span>&#9679;</span> For the Mac app: macOS 15 (Sequoia) or later, and the same Apple Account</li>
+      <li><span>&#9679;</span> iCloud Drive turned on</li>
+      <li><span>&#9679;</span> Notifications: Kaspi Gold and Freedom. Statements: Kaspi Gold, Freedom and Halyk</li>
     </ul>
   </div>
 
